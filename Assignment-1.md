@@ -1,5 +1,5 @@
 ## Methods and processes
-We've chosen to use GitHub Issues together with GitHub Projects using Kanban. Kanban was chosen because the team lead has previous experience using it and it has built-in support for Kanban with automatic swimlane progression. 
+We've chosen to use GitHub Issues together with GitHub Projects using Kanban. Kanban was chosen because the team lead has previous experience using it and it has built-in support for Kanban with automatic swimlane progression. We'll be using `git-flow` for the workflow with `git`, as this both forces us to use good branches and proper `develop` and `master` separation.
 
 ## Technologies
 We've chosen to use the latest OpenJDK release, which as of this writing is OpenJDK 11. 
