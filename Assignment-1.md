@@ -43,7 +43,7 @@ We've chosen to select roles based on preference and not experience. The roles w
   * Meeting twice a week, communicating, reviewing and making sure everyone is on the same page
 
 ## Assignments for next time
-* Get confortable with git
+* Get comfortable with git, github
 * Look at the game rules, understanding the game
 * Sondre: Make user histories
 
