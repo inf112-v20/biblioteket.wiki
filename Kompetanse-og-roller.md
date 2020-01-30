@@ -5,7 +5,9 @@
 * Tobias:
 * Simen:
 
-Roller:
-* Teamlead: Sondre
-* Kundekontakt: Silje
-* Sekretær: Marcus
+Roles:
+We've chosen to select roles based on preference and not experience. The roles we've chosen are team lead, customer contact and secretary as we feel that the team lead should also be responsible for `git`.
+
+* Team lead: Sondre
+* Customer contact: Silje
+* Secretary: Marcus
