@@ -1,6 +1,9 @@
 ## Methods and processes
 We've chosen to use GitHub Issues together with GitHub Projects using Kanban. Kanban was chosen because the team lead has previous experience using it and it has built-in support for Kanban with automatic swimlane progression. 
 
+## Technologies
+We've chosen to use the latest OpenJDK release, which as of this writing is OpenJDK 11. 
+
 ## Members
 * Sondre: Git, Java, utviklingsprosess, 
 * Silje: Java, INF100, INF101, INF102
