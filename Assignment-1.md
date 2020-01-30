@@ -16,7 +16,34 @@ We've chosen to use the latest OpenJDK release, which as of this writing is Open
 We've chosen to select roles based on preference and not experience. The roles we've chosen are team lead, customer contact and secretary as we feel that the team lead should also be responsible for `git`.
 
 * Team lead: Sondre
+  * Responsible for the technology 
 * Customer contact: Silje
+  * Responsible for the product 
 * Secretary: Marcus
+  * Take care of written assignments
+  * 
 * GDX developer: Tor Kristian
+  * Take a look at GDX, make a small presentation for the rest of the group
 * JUnit/tester: Tobias
+  * 
+
+## Development methodology
+* Communication
+  * In-person meetings: Tuesdays 16.00 - 18.00
+  * Slack, Slack notifications
+* Development
+  * TDD - JUnit
+  * JavaDocs
+  * Relevant method & variable names
+  * Code review for all pull requests
+  * Pair programming is difficult, as the scheduling is difficult as students.
+* Workload, working together as student with different schedules
+  * Git, Github - Protected master branch
+  * Documents and diagrams in seperate branch, to not clutter the commits
+  * Meeting twice a week, communicating, reviewing and making sure everyone is on the same page
+
+## Assignments for next time
+* Get confortable with git
+* Look at the game rules, understanding the game
+* Sondre: Make user histories
+
