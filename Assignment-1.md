@@ -47,5 +47,10 @@ We've chosen to select roles based on preference and not experience. The roles w
 * Get comfortable with git, github
 * Look at the game rules, understanding the game
 * Download IntelliJ
-* Sondre: Make user histories
+
+* Prepare for doing assignment 2 (Silje)
+* Make user histories (Sondre)
+* Look into LibGDX (Tor Kristian)
+* Work on written assignment (Marcus)
+* Look into methods for test-driven developmen with JUnit 5 (Tobias)
 
