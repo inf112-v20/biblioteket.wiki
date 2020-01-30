@@ -2,7 +2,7 @@
 * Silje: Java, INF100, INF101, INF102
 * Tor Kristian: INF100, INF101, INF102
 * Marcus: INF100, INF101, INF102, INF122
-* Tobias:
+* Tobias: INF100, INF101, INF122, INF102
 * Simen:
 
 Roles:
@@ -11,3 +11,4 @@ We've chosen to select roles based on preference and not experience. The roles w
 * Team lead: Sondre
 * Customer contact: Silje
 * Secretary: Marcus
+* GDX developer: Tor Kristian
