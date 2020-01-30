@@ -37,6 +37,7 @@ We've chosen to select roles based on preference and not experience. The roles w
   * Relevant method & variable names
   * Code review for all pull requests
   * Pair programming is difficult, as the scheduling is difficult as students.
+  * Java 11, IntelliJ
 * Workload, working together as student with different schedules
   * Git, Github - Protected master branch
   * Documents and diagrams in seperate branch, to not clutter the commits
@@ -45,5 +46,6 @@ We've chosen to select roles based on preference and not experience. The roles w
 ## Assignments for next time
 * Get comfortable with git, github
 * Look at the game rules, understanding the game
+* Download IntelliJ
 * Sondre: Make user histories
 
