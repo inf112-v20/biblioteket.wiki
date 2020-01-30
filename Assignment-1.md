@@ -21,11 +21,11 @@ We've chosen to select roles based on preference and not experience. The roles w
   * Responsible for the product 
 * Secretary: Marcus
   * Take care of written assignments
-  * 
+  * Take meeting notes
 * GDX developer: Tor Kristian
   * Take a look at GDX, make a small presentation for the rest of the group
 * JUnit/tester: Tobias
-  * 
+  * Responsible for the Test-driven development
 
 ## Development methodology
 * Communication
