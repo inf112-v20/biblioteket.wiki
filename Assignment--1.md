@@ -149,6 +149,21 @@ Before the announcement and tutorial for TravisCI and Codacy were published we h
 Given that we’re using Kanban the flow is quite simple, issues are either in the backlog or assigned and in progress, and depending on how developed they are how far along the lanes they’ve reached. Our GitHub Project board is a board that will follow us through the development of the game, from start to finish (as we will regard this as a 1.0 release).
 
 We’ve explicitly chosen to be light on details for user stories, and had we used something like Jira we’d have a single epic that issues would depend on. Instead, we will use milestones as a sort-of epic, with a single “epic” issue that lists the user stories, what the require and relevant details on progress etc.
+
+This issue supersedes #1.
+
+* **Prerequisites:**
+  * We need #12, #13 and #3 to be ready before commencing on user stories.
+
+## User stories
+
+* As a user, I want to be able to see my game, as I need it to be able o play
+  * See #9 and #11.
+* As a user, I want to be able to interact with my game so that I can use it
+  * The game should use standard keybindings for moving the game piece
+* As a user, I expect my piece to move according to the input I give
+  * The player piece cannot move outside the bounds of the game
+  * The player piece interacts with the environment in expected ways, e.g. celebrating when reaching the goal
  
 ## Retrospective
 In the meeting on Thursday 30.01, we did a lot for the written part of the assignment together, which made sure that we knew where we were headed. A new meeting was planned for Tuesday 04.02, and everyone were given assignments. We got the project board started. This ensured that we were able to be very productive when we met again Tuesday.
