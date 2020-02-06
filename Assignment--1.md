@@ -1,7 +1,7 @@
 # Assignment 1 - Biblioteket
 # Task 1 - Organize the team
  
-Our groups consist of five people. Everyone studies IT, but at different levels and with different subject combinations. Our common courses are INF100, INF101 and INF102, which are the basic programming courses UIB offers. We've chosen to select roles based both on preference and experience.
+Our groups consist of five people. Everyone studies IT, but at different levels and with different subject combinations. Our common courses are INF100, INF101 and INF102, which are the basic programming courses UIB offers. We've chosen to select roles based both on preference and experience. We chose the group name Biblioteket. 
 
 Sondre is in his third year studying computer science (Datateknologi) has a part-time job working as a developer, and therefore is experienced with software development in teams, as well as many relevant technologies such as `git` and `maven`. He is mainly responsible for the overall quality and software implementation. It will be important to him to be aware of what everyone is working on so he can coordinate properly.
 
