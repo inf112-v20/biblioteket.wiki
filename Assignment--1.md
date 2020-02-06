@@ -140,8 +140,6 @@ We will have in-person meetings at least twice a week. As of now, we are meeting
 As the team lead, Sondre will ultimately be responsible for task assignment and quality of the submitted code through pull requests. No code can be merged into the develop branch without another developer reviewing and giving it a thumbs up. Together with GitHub Projects and their automation for Kanban it’s easy to get an overview of what needs to be done, what is in progress or if something has stalled. Everyone will get follow-ups and the help they require through the multiple in-person meetings as well as our Slack channel. We might also experiment with pair-programming, though scheduling might make this difficult. The first programming task, creating the board, was done in-person with everyone contributing and working together on a single computer.
  
 
-
-
 # Task 4 - Code
 
 ## Scaffolding
@@ -153,7 +151,7 @@ Given that we’re using Kanban the flow is quite simple, issues are either in t
 ## User Stories
 We’ve explicitly chosen to be light on details for user stories, and had we used something like Jira we’d have a single epic that issues would depend on. Instead, we will use milestones as a sort-of epic, with a single “epic” issue that lists the user stories, what the requirements and relevant details on progress etc.
 
-* As a user, I want to be able to see my game, as I need it to be able o play
+* As a user, I want to be able to see my game, as I need it to be able to play
 * As a user, I want to be able to interact with my game so that I can use it
   * The game should use standard keybindings for moving the game piece
 * As a user, I expect my piece to move according to the input I give
