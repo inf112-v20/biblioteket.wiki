@@ -22,63 +22,63 @@ In Robo Rally each player chooses a robot that they will use to navigate the boa
 ## List of system requirements based on the high-level requirements
 
 ### Make sure the visuals work.
-Show the game board. 
-Show the player.
-Show a flag. 
+* Show the game board. 
+* Show the player.
+* Show a flag. 
 
 ### Be able to move around the board
-Handing out program cards.
-The player can choose program cards.
-The player can approve their choice of cards.
-Reveal program cards for each register in turn.
-A robot will move according to how it was programmed.
+* Handing out program cards.
+* The player can choose program cards.
+* The player can approve their choice of cards.
+* Reveal program cards for each register in turn.
+* A robot will move according to how it was programmed.
 
 ### Visiting flags and winning the game
-The robots are able to visit the flags.
-The game keeps track of which flags each robot has visited. (Later also show it).
-The game knows which order the flags have to be visited.
-Winning the game by visiting all the flags in the correct order.
-The game finishes when someone wins (later be prompted if they want to continue to play).
+* The robots are able to visit the flags.
+* The game keeps track of which flags each robot has visited. (Later also show it).
+* The game knows which order the flags have to be visited.
+* Winning the game by visiting all the flags in the correct order.
+* The game finishes when someone wins (later be prompted if they want to continue to play).
 
 ### Death
-The players can die.
-The player will die if they move out of the board.
-When all players are dead the game finishes. 
+* The players can die.
+* The player will die if they move out of the board.
+* When all players are dead the game finishes. 
 
 ### Damage 
-Robots can receive damage.
-Robots die if they receive 10 damage.
+* Robots can receive damage.
+* Robots die if they receive 10 damage.
 
 ### Lasers - way to take damage
-A robot being hit by a laser causes damage.
-Show board lasers.
-Board can fire lasers in a specific direction. (I think some fire two lasers)
-Robot fire lasers in the direction they are turned. 
+* A robot being hit by a laser causes damage.
+* Show board lasers.
+* Board can fire lasers in a specific direction. (I think some fire two lasers)
+* Robot fire lasers in the direction they are turned. 
 
 ### Walls and things that stop lasers
-Show walls, they are placed between tiles.
-Walls stop robots from moving, they are not able to pass through a wall.
-Walls stop lasers.
-Robots stop lasers.
+* Show walls, they are placed between tiles.
+* Walls stop robots from moving, they are not able to pass through a wall.
+* Walls stop lasers.
+* Robots stop lasers.
 
 ### Multiple lives and respawn
-Robots have lives. (might be adjustable at the start of the game, how many they have?)
-Robots will lose a life when they die.
-When a robot dies all the damage they have received is removed.  
-Show where each robot’s archive is. 
-The Archive will at first be where the robot starts the game.
-When a robot dies but still has lives left it will come back; it will respawn at its archive. 
-When a robot visits a flag their archive will be moved to that flag. ( Remember to later add that it will be moved to wrench) 
-Robots are allowed to share archive tile, but the robots cannot share tile. 
-Robots will re-enter in the order they were destroyed.
-Repair damage - Wrenches and power down
-Show single-wrench (Cross wrench will do the same until option cards are added).
-When a robot ends a register at a wrench it places their archive there.
-If a robot ends their LAST register at single-wrench it will repair one damage. 
-A player can announce their intention to go into power down the NEXT round. 
-When the NEXT round starts the player will not receive any program cards, but all the damage will be removed.
-A robot in power down can still receive damage.
-At the start of the following round after a power down, the player can declare that they will stay in power down. If so the damage is again removed. Otherwise, they get cards. 
+* Robots have lives. (might be adjustable at the start of the game, how many they have?)
+* Robots will lose a life when they die.
+* When a robot dies all the damage they have received is removed.  
+* Show where each robot’s archive is. 
+* The Archive will at first be where the robot starts the game.
+* When a robot dies but still has lives left it will come back; it will respawn at its archive. 
+* When a robot visits a flag their archive will be moved to that flag. ( Remember to later add that it will be moved to wrench) 
+* Robots are allowed to share archive tile, but the robots cannot share tile. 
+* Robots will re-enter in the order they were destroyed.
+* Repair damage - Wrenches and power down
+* Show single-wrench (Cross wrench will do the same until option cards are added).
+* When a robot ends a register at a wrench it places their archive there.
+* If a robot ends their LAST register at single-wrench it will repair one damage. 
+* A player can announce their intention to go into power down the NEXT round. 
+* When the NEXT round starts the player will not receive any program cards, but all the damage will be removed.
+* A robot in power down can still receive damage.
+* At the start of the following round after a power down, the player can declare that they will stay in power down. If so * the damage is again removed. Otherwise, they get cards. 
 
 ### Locked registers
 Damaged robots get one fewer Program card for each Damage token they have.
