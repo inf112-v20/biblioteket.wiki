@@ -178,3 +178,4 @@ When we start working more on the logic of the game, testing will be an importan
 All transcripts are listed by date at our wiki.
 [Transcripts Thursday 30.01](https://github.com/inf112-v20/biblioteket/wiki/Transcript-30.01)
 [Transcripts Tuesday 04.02](https://github.com/inf112-v20/biblioteket/wiki/Transcript-04.02)
+[Transcripts Thursday 06.02](https://github.com/inf112-v20/biblioteket/wiki/Transcript-06.02)
