@@ -3,15 +3,15 @@
  
 Our groups consist of five people. Everyone studies IT, but at different levels and with different subject combinations. Our common courses are INF100, INF101 and INF102, which are the basic programming courses UIB offers. We've chosen to select roles based both on preference and experience.
 
-Sondre has a part-time job working as a developer, and therefore is experienced with software development in teams, as well as many relevant technologies such as `git` and `maven`. He is mainly responsible for the overall quality and software implementation. It will be important to him to be aware of what everyone is working on so he can coordinate properly.
+Sondre is in his third year studying computer science (Datateknologi) has a part-time job working as a developer, and therefore is experienced with software development in teams, as well as many relevant technologies such as `git` and `maven`. He is mainly responsible for the overall quality and software implementation. It will be important to him to be aware of what everyone is working on so he can coordinate properly.
 
 Silje studies IKT at the Faculty of Social Sciences and has therefore also taken some INFO courses such as INFO100, INFO110, INFO 125 and INFO116. She also holds a bachelor's degree in business administration. Silje was assigned the role of customer contact and will be responsible for the product, in the sense that what we develop actually meets the assignment and other specifications we may choose to set. She will also be in charge of making sure we correctly implement the rules and gameplay of Robo Rally, as well as being responsible for prioritizing which features we are to include in our version of this game. 
  
-Marcus is the secretary. He will be the main person responsible for the written part of all assignments. This must also be double-checked against the correction form that belongs to each assignment. Furthermore, he will also be responsible for writing the transcripts from each meeting.
+Marcus studies computer science (Datavitenskap) in his second year. He is the secretary. He will be the main person responsible for the written part of all assignments. This must also be double-checked against the correction form that belongs to each assignment. Furthermore, he will also be responsible for writing the transcripts from each meeting.
 
-Tor-Kristian is the `libGDX` developer. As none of the group members had prior knowledge to `libGDX`, we considered it appropriate that someone took responsibility to familiarize themselves with it. This may change as we get further along in the project, for instance head of UX (user interaction). As of now, his responsibility is to finish creating the board, following the guide on MittUIB.
+Tor-Kristian studies computer science (Datavitenskap) in his second year. He is the `libGDX` developer. As none of the group members had prior knowledge to `libGDX`, we considered it appropriate that someone took responsibility to familiarize themselves with it. This may change as we get further along in the project, for instance head of UX (user interaction). As of now, his responsibility is to finish creating the board, following the guide on MittUIB.
 
-Tobias was assigned the role as our test manager and will be leading the Test-driven development. His main responsibility is to make sure everyone follows good practices for TDD. This will be important to ensure the quality of our code. 
+Tobias in his second year studying computer science (Datateknologi) was assigned the role as our test manager and will be leading the Test-driven development. His main responsibility is to make sure everyone follows good practices for TDD. This will be important to ensure the quality of our code. 
 For the project board, we have chosen GitHub Projects as Sondre has prior experience with this, as well as the practicality of it as it is integrated with GitHub.
 
 
