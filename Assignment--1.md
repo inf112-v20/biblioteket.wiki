@@ -169,10 +169,12 @@ On Tuesday Tor-Kristian gave a presentation on `libGDX`, and Sondre gave a prese
 So far everything has been working very well in the team. It will be important to continue to focus on our communication so no one is left behind as we move forward with this project.
 
 
-## Regarding tests
+## Regarding testing
 So far, all of our code is based on the guide on LibGDX and tiled posted to MittUiB. We feel like this should be sufficinet because it answers the entire coding part of the first assignment, and we would rather spend the time working on the written part of the assignment.
 A consequence of this is that we dont have anything to test. We only have the Main and Game classes, and we dont know how write tests using the LibGDX framework. 
 When we start working more on the logic of the game, testing will be an important part of our development process. 
 
 ## Transcripts 
 All transcripts are listed by date at our wiki.
+[Transcripts Thursday 30.01](https://github.com/inf112-v20/biblioteket/wiki/Transcript-30.01)
+[Transcripts Tuesday 04.02](https://github.com/inf112-v20/biblioteket/wiki/Transcript-04.02)
