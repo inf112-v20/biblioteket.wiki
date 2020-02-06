@@ -152,13 +152,7 @@ Given that we’re using Kanban the flow is quite simple, issues are either in t
 ## User Stories
 We’ve explicitly chosen to be light on details for user stories, and had we used something like Jira we’d have a single epic that issues would depend on. Instead, we will use milestones as a sort-of epic, with a single “epic” issue that lists the user stories, what the requirements and relevant details on progress etc.
 
-This issue supersedes #1.
-
-* **Prerequisites:**
-  * We need #12, #13 and #3 to be ready before commencing on user stories.
-
 * As a user, I want to be able to see my game, as I need it to be able o play
-  * See #9 and #11.
 * As a user, I want to be able to interact with my game so that I can use it
   * The game should use standard keybindings for moving the game piece
 * As a user, I expect my piece to move according to the input I give
