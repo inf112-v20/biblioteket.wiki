@@ -163,3 +163,6 @@ We’ve explicitly chosen to be light on details for user stories, and had we us
 In the meeting on Thursday 30.01, we did a lot for the written part of the assignment together, which made sure that we knew where we were headed. A new meeting was planned for Tuesday 04.02, and everyone were given assignments. We got the project board started. This ensured that we were able to be very productive when we met again Tuesday.
 On Tuesday Tor-Kristian gave a presentation on `libGDX`, and Sondre gave a presentation on `git`, going over gitignore, pull requests, code review, project board, branches, merges, merge conflicts. The rest of the day was spent going through the libGDX guide on MittUIB together, because of this the spread of commits is not very even between members of the group. 
 So far everything has been working very well in the team. It will be important to continue to focus on our communication so no one is left behind as we move forward with this project.
+
+## Transcripts 
+All transcripts are listed by date at our wiki.
