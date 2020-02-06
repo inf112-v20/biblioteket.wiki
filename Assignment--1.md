@@ -8,7 +8,7 @@ Silje studies IKT at the Faculty of Social Sciences and has therefore also taken
  
 Marcus is the secretary. He will be the main person responsible for the written part of all assignments. This must also be double-checked against the correction form that belongs to each assignment. Furthermore, he will also be responsible for writing the transcripts from each meeting.
 
-Tor-Kristian is the GDX developer. As none of the group members had prior knowledge to libGDX, we considered it appropriate that someone took responsibility to familiarize themselves with it. This may change as we get further along in the project, for instance head of UX (user interaction). As of now, his responsibility is to finish creating the board, following the guide on MittUIB.
+Tor-Kristian is the `libGDX` developer. As none of the group members had prior knowledge to `libGDX`, we considered it appropriate that someone took responsibility to familiarize themselves with it. This may change as we get further along in the project, for instance head of UX (user interaction). As of now, his responsibility is to finish creating the board, following the guide on MittUIB.
 
 Tobias was assigned the role as our test manager and will be leading the Test-driven development. His main responsibility is to make sure everyone follows good practices for TDD. This will be important to ensure the quality of our code. 
 For the project board, we have chosen GitHub Projects as Sondre has prior experience with this, as well as the practicality of it as it is integrated with GitHub.
@@ -131,10 +131,11 @@ We will be using Kanban for this project. As well as being well integrated with 
 
 ## Developing functional and well-documented software
 The team will follow the principles of test-driven development to ensure the best quality of code. Readability will be important when working together on a codebase over a long time. Relevant method and variable names, as well as javadocs where necessary will help make the code maintainable over time. Another step to ensure the quality of our code will be to have a protected master branch only available to the team lead and code review for every pull request. Regarding pair programming, this might be difficult because of varying schedules, so this is not a priority as of now. (Although not a priority we still employ this method at our in-person meetings.)
-Everyone will be using Java 11, the newest version IntelliJ for writing code and JUnit 5 for testing. Maven will be used for continuous integration.
+Everyone will be using Java 11, the newest version IntelliJ for writing code and JUnit 5 for testing. `Maven` will be used for continuous integration.
 
 ## Communication
 We will have in-person meetings at least twice a week. As of now, we are meeting at the groups Thursdays 0915-1100 and Tuesdays 1600-1800. Outside of this, we will communicate with the team through slack
+
 As the team lead, Sondre will ultimately be responsible for task assignment and quality of the submitted code through pull requests. No code can be merged into the develop branch without another developer reviewing and giving it a thumbs up. Together with GitHub Projects and their automation for Kanban it’s easy to get an overview of what needs to be done, what is in progress or if something has stalled. Everyone will get follow-ups and the help they require through the multiple in-person meetings as well as our Slack channel. We might also experiment with pair-programming, though scheduling might make this difficult. The first programming task, creating the board, was done in-person with everyone contributing and working together on a single computer.
  
 
@@ -152,5 +153,5 @@ We’ve explicitly chosen to be light on details for user stories, and had we us
  
 ## Retrospective
 In the meeting on Thursday 30.01, we did a lot for the written part of the assignment together, which made sure that we knew where we were headed. A new meeting was planned for Tuesday 04.02, and everyone were given assignments. We got the project board started. This ensured that we were able to be very productive when we met again Tuesday.
-On Tuesday Tor-Kristian gave a presentation on `LibGDX`, and Sondre gave a presentation on `git`, going over gitignore, pull requests, code review, project board, branches, merges, merge conflicts. The rest of the day was spent going through the LibGDX guide on MittUIB together, because of this the spread of commits is not very even between members of the group. 
+On Tuesday Tor-Kristian gave a presentation on `libGDX`, and Sondre gave a presentation on `git`, going over gitignore, pull requests, code review, project board, branches, merges, merge conflicts. The rest of the day was spent going through the libGDX guide on MittUIB together, because of this the spread of commits is not very even between members of the group. 
 So far everything has been working very well in the team. It will be important to continue to focus on our communication so no one is left behind as we move forward with this project.
