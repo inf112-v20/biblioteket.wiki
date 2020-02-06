@@ -81,48 +81,48 @@ In Robo Rally each player chooses a robot that they will use to navigate the boa
 * At the start of the following round after a power down, the player can declare that they will stay in power down. If so * the damage is again removed. Otherwise, they get cards. 
 
 ### Locked registers
-Damaged robots get one fewer Program card for each Damage token they have.
-If a robot has 5 or more Damage tokens, its registers begin to lock up, from register 5 all the way down to register 1.
-Once a register is locked, the Program card in that register stays there until the damage locking the register is repaired.
-Being repaired will reverse the locked registers.
+* Damaged robots get one fewer Program card for each Damage token they have.
+* If a robot has 5 or more Damage tokens, its registers begin to lock up, from register 5 all the way down to register 1.
+* Once a register is locked, the Program card in that register stays there until the damage locking the register is repaired.
+* Being repaired will reverse the locked registers.
 
 ### Moving elements on board
-Show express conveyor belts.
-Express conveyor belts move robots two steps.
-Show normal conveyor belts.
-Normal conveyor belts move robots one step.
-Some conveyor belts make the robot rotate 90 degrees. 
-Show pushers.
-Pushers shove the robots away.
-Show gears.
-Gears rotate 90 degrees.
+* Show express conveyor belts.
+* Express conveyor belts move robots two steps.
+* Show normal conveyor belts.
+* Normal conveyor belts move robots one step.
+* Some conveyor belts make the robot rotate 90 degrees. 
+* Show pushers.
+* Pushers shove the robots away.
+* Show gears.
+* Gears rotate 90 degrees.
 
 ### Adding more players and pushing robots
-Show multiple players.
-The different Program cards have a priority number.
-Higher priority number means faster movement.
-Robots can be pushed by other robots when they collide.
-Robots cannot share tile.
-Robots cannot be pushed through walls.
-Conveyor belts do not make robots push each other.
+* Show multiple players.
+* The different Program cards have a priority number.
+* Higher priority number means faster movement.
+* Robots can be pushed by other robots when they collide.
+* Robots cannot share tile.
+* Robots cannot be pushed through walls.
+* Conveyor belts do not make robots push each other.
 
 ### Timer 
-When the second to last player has placed their Program cards a timer goes off and the last player has 30 seconds to choose Program cards.
-Random cards are assigned the registers without Program cards.
-If all but one player is in power down then the players have 3x30 = 90 seconds to choose cards.
+* When the second to last player has placed their Program cards a timer goes off and the last player has 30 seconds to choose Program cards.
+* Random cards are assigned the registers without Program cards.
+* If all but one player is in power down then the players have 3x30 = 90 seconds to choose cards.
 
 ### Option cards
-Show cross-wrench
-Add Option cards
-If a robot ends the last register at a cross-wrench then one damage is repaired and they are assigned an Option card.
-A destroyed robot immediately loses an Option card of the player’s choice.
-a robot with an Option card can discard it to avoid receiving a Damage token
+* Show cross-wrench
+* Add Option cards
+* If a robot ends the last register at a cross-wrench then one damage is repaired and they are assigned an Option card.
+* A destroyed robot immediately loses an Option card of the player’s choice.
+* a robot with an Option card can discard it to avoid receiving a Damage token
 
 ## A priority list of requirements for the first iteration’
 
-Show the game board. 
-Show the player.
-Show a flag. 
+* Show the game board. 
+* Show the player.
+* Show a flag. 
 
 # Task 3 - Select and customize a process for the team
 
