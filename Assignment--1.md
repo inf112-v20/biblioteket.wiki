@@ -151,13 +151,18 @@ Given that we’re using Kanban the flow is quite simple, issues are either in t
 ## User Stories
 We’ve explicitly chosen to be light on details for user stories, and had we used something like Jira we’d have a single epic that issues would depend on. Instead, we will use milestones as a sort-of epic, with a single “epic” issue that lists the user stories, what the requirements and relevant details on progress etc.
 
-* As a user, I want to be able to see my game, as I need it to be able to play
+
+
+## User stories
+
+* As a user, I want to be able to see my game, as I need it to be able to play it
+  * **Criteria:** Once the user starts the game they should see a new game board with the player piece in position `(0,0)`, a black hole in the middle and a flag in `(4,0)`.
 * As a user, I want to be able to interact with my game so that I can use it
-  * The game should use standard keybindings for moving the game piece
+  * **Criteria:** After the game has started user input should be accepted, with the choice of normal computer gaming controls (e.g. `WASD` for moving). Pressing a single button moves the player piece in the given direction, barring any blocked movement.
 * As a user, I expect my piece to move according to the input I give
-  * The player piece cannot move outside the bounds of the game
-  * The player piece interacts with the environment in expected ways, e.g. celebrating when reaching the goal
- 
+  * **Criteria:** When giving commands to my piece I expect it to behave predictable, e.g. move in the given direction unless blocked or otherwise unable to. If the player piece reaches cells that interacts with it, it should graphically show that the piece is being interacted with. E.g. if the piece gets to the flag it should have a visible effect, same as if it reaches the hole in the middle.
+
+
 ## Retrospective
 In the meeting on Thursday 30.01, we did a lot for the written part of the assignment together, which made sure that we knew where we were headed. A new meeting was planned for Tuesday 04.02, and everyone were given assignments. We got the project board started. This ensured that we were able to be very productive when we met again Tuesday.
 On Tuesday Tor-Kristian gave a presentation on `libGDX`, and Sondre gave a presentation on `git`, going over gitignore, pull requests, code review, project board, branches, merges, merge conflicts. The rest of the day was spent going through the libGDX guide on MittUIB together, because of this the spread of commits is not very even between members of the group. 
