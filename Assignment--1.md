@@ -147,7 +147,6 @@ As the team lead, Sondre will ultimately be responsible for task assignment and 
 Before the announcement and tutorial for TravisCI and Codacy were published we had already settled on GitHub Actions as our choice of CI and SonarQube for static code analysis and quality. The choice of GitHub Actions was primarily because of Sondres familiarity with them but also because of how well integrated they are with the overall product of GitHub. Both the master and develop branch has been protected from being pushed to by accident and requires a pull request to be accepted, we’ve chosen to use GitFlow for managing branches and releases. This is both a proven and easy way to separate what has been released to the customers (the last commit in master is what is currently released), how far along you’ve come (how far ahead is develop?) and individual branches for features, fixes etc.
 
 Given that we’re using Kanban the flow is quite simple, issues are either in the backlog or assigned and in progress, and depending on how developed they are how far along the lanes they’ve reached. Our GitHub Project board is a board that will follow us through the development of the game, from start to finish (as we will regard this as a 1.0 release).
-User stories
 
 We’ve explicitly chosen to be light on details for user stories, and had we used something like Jira we’d have a single epic that issues would depend on. Instead, we will use milestones as a sort-of epic, with a single “epic” issue that lists the user stories, what the require and relevant details on progress etc.
  
