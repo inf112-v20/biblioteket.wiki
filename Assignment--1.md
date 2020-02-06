@@ -4,6 +4,7 @@
 Our groups consist of five people. Everyone studies IT, but at different levels and with different subject combinations. Our common courses are INF100, INF101 and INF102, which are the basic programming courses UIB offers. We've chosen to select roles based both on preference and experience.
 
 Sondre has a part-time job working as a developer, and therefore is experienced with software development in teams, as well as many relevant technologies such as `git` and `maven`. He is mainly responsible for the overall quality and software implementation. It will be important to him to be aware of what everyone is working on so he can coordinate properly.
+
 Silje studies IKT at the Faculty of Social Sciences and has therefore also taken some INFO courses such as INFO100, INFO110, INFO 125 and INFO116. She also holds a bachelor's degree in business administration. Silje was assigned the role of customer contact and will be responsible for the product, in the sense that what we develop actually meets the assignment and other specifications we may choose to set. She will also be in charge of making sure we correctly implement the rules and gameplay of Robo Rally, as well as being responsible for prioritizing which features we are to include in our version of this game. 
  
 Marcus is the secretary. He will be the main person responsible for the written part of all assignments. This must also be double-checked against the correction form that belongs to each assignment. Furthermore, he will also be responsible for writing the transcripts from each meeting.
