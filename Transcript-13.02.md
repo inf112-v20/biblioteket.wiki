@@ -1,20 +1,19 @@
-Planlegging av hvordan spillet skal se ut (enkel ide/UML)
-	- Greit å ha på plass før vi begynner å kode
+Planning how the code is going do look(Simple ideas for class structure/UML draft)
+* Its practical to have an idea of this before starting to code, especially when multiple people are working together
 	
 
-Se på prioritering av brukerhistorier
-	- Se på innen oblig 2
-		○ Representasjon av brettet
-		○ Abstraksjoner for roboter og bevegelse
-		○ Grafiske elementer
-	- Videre (Foreløpig, avhenger av hvordan oblig 2 ser ut)
-		○ Plukke opp flagg
-		○ Dø
-		○ Win condition
+Look at priorities for user stories
+* What we can work on before 2nd assignment
+  * Board representation
+  * Abstractions for robot and movement
+  * Graphical elements/User interface
+* Further (Temporary, depending on the 2nd assignment)
+  * Picking up flags, win condition
+  * Dying, lose condition
 
-Lagt til nye issues som skal gjøres til neste gruppetime
-Tor-Kristian: Enkelt brukergrensesnitt
-Silje: Player representation
-Marcus: Board representation
-Sondre: Map reader
-Tobias: GameObjects, testing
+Added new issues for next group session
+* Tor-Kristian: Simple user interface
+* Silje: Player representation
+* Marcus: Board representation
+* Sondre: Map reader
+* Tobias: GameObjects, testing
