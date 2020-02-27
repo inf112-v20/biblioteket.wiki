@@ -56,7 +56,7 @@ We should also improve at making sure everyone is working and committing their w
 During this assignment, Tor Kristian and Tobias will have less commits because of the teams decision to give them the secretary role and to do the written assignment together. 
 
 
- # Task 2 - Requirements 
+# Task 2 - Requirements 
 
 ## User Stories 
 
