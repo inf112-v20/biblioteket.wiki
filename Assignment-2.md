@@ -73,3 +73,16 @@ Because of how little the user will see of the work this sprint we also did a fe
   * A robot is an element, and so is a laser or a flag. As such they should inherit a common interface exposing the minimally required methods for an element.
 * **Criteria:** A player should control one and only one robot.
   * A player has HP and a robot takes damage. We need to ensure that a player can never control more than one robot at a time and that damage inflicted (and subsequently the death of a robot) affects his or hers HP.
+
+
+# Task 3 - Code 
+
+## Transcripts
+
+All transcripts are listed by date at our wiki.
+
+* [Transcripts Thursday 13.02](https://github.com/inf112-v20/biblioteket/wiki/Transcript-13.02)
+* [Transcripts Thursday 20.02](https://github.com/inf112-v20/biblioteket/wiki/Transcript-20.02)
+* [Transcripts Tuesday 25.02](https://github.com/inf112-v20/biblioteket/wiki/Transcript-25.02)
+* [Transcripts Thursday 27.02](https://github.com/inf112-v20/biblioteket/wiki/Transcript-27.02)
+
