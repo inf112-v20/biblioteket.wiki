@@ -62,14 +62,14 @@ During this assignment, Tor Kristian and Tobias will have less commits because o
 
 We generally went light on user stories for this release as most of the implementation is back-end related and as such has very little visibility to any users.
 * As a user I expect the game does not allow me to do illegal moves
-The game should handle collisions between players or a user moving outside the bounds of the game without crashing or throwing errors.
-* **Criteria:** Once the game has initialized and we have created a set amount of players, attempting to move a robot of the grid itself should not work. Neither should players be able to move onto tiles already occupied unless they have cards that can for example push other robots away.
+  * The game should handle collisions between players or a user moving outside the bounds of the game without crashing or throwing errors.
+  * **Criteria:** Once the game has initialized and we have created a set amount of players, attempting to move a robot of the grid itself should not work. Neither should players be able to move onto tiles already occupied unless they have cards that can for example push other robots away.
 ## Developer Stories 
 
 Because of how little the user will see of the work this sprint we also did a few acceptance criteria specifically for us developers.
-Criteria: The game should abstract away locations and the underlying grid and use that to represent elements on the board, not the other way around.
-We need a way to keep track of the position of elements, and a grid that matches the entire board.
-Criteria: The game should have a clear hierarchy of inheritance for elements, with a single root interface that is inherited down through the specific elements placed on the grid.
-A robot is an element, and so is a laser or a flag. As such they should inherit a common interface exposing the minimally required methods for an element.
-Criteria: A player should control one and only one robot.
-A player has HP and a robot takes damage. We need to ensure that a player can never control more than one robot at a time and that damage inflicted (and subsequently the death of a robot) affects his or hers HP.
+* **Criteria:** The game should abstract away locations and the underlying grid and use that to represent elements on the board, not the other way around.
+  * We need a way to keep track of the position of elements, and a grid that matches the entire board.
+* **Criteria:** The game should have a clear hierarchy of inheritance for elements, with a single root interface that is inherited down through the specific elements placed on the grid.
+  * A robot is an element, and so is a laser or a flag. As such they should inherit a common interface exposing the minimally required methods for an element.
+* **Criteria:** A player should control one and only one robot.
+  * A player has HP and a robot takes damage. We need to ensure that a player can never control more than one robot at a time and that damage inflicted (and subsequently the death of a robot) affects his or hers HP.
