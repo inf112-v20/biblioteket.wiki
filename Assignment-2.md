@@ -61,9 +61,9 @@ During this assignment, Tor Kristian and Tobias will have less commits because o
 ## User Stories 
 
 We generally went light on user stories for this release as most of the implementation is back-end related and as such has very little visibility to any users.
-As a user I expect the game does not allow me to do illegal moves
+* As a user I expect the game does not allow me to do illegal moves
 The game should handle collisions between players or a user moving outside the bounds of the game without crashing or throwing errors.
-Criteria: Once the game has initialized and we have created a set amount of players, attempting to move a robot of the grid itself should not work. Neither should players be able to move onto tiles already occupied unless they have cards that can for example push other robots away.
+* * Criteria: Once the game has initialized and we have created a set amount of players, attempting to move a robot of the grid itself should not work. Neither should players be able to move onto tiles already occupied unless they have cards that can for example push other robots away.
 ## Developer Stories 
 
 Because of how little the user will see of the work this sprint we also did a few acceptance criteria specifically for us developers.
