@@ -74,6 +74,10 @@ Because of how little the user will see of the work this sprint we also did a fe
 * **Criteria:** A player should control one and only one robot.
   * A player has HP and a robot takes damage. We need to ensure that a player can never control more than one robot at a time and that damage inflicted (and subsequently the death of a robot) affects his or hers HP.
 
+## A priority list of requirements for the second iteration
+*
+*
+*
 
 # Task 3 - Code 
 
