@@ -1,9 +1,9 @@
 Meeting on Zoom 17.03 14.15
 
-We need to prepare for an MVP by 27.03
+We need to prepare for an MVP by 27.03.  
 Everyone opening draft pull requests for Sondre to merch into develop
 
-Game objects are working, going forward we are working on game loop, player, ux
+Game objects are working, going forward we are working on game loop, player, ux  
 The goal for this iteration is to have multiple players that can move with cards, and a win condition
 
 Tor Kristian: 
