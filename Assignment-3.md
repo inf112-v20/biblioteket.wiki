@@ -1,4 +1,4 @@
-# Task 1 - The team and prodject
+# Task 1 - Team and Project
 
 There is no denying that this has become a very different work situation for all of us. The coronavirus and the shutdown of universities, among other things, means that we all have to adapt to a new everyday life.  
 
