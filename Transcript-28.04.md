@@ -4,7 +4,7 @@
 * Mer bruk av testing, hvordan jobbe rundt det
 * Å lese dokumentasjon for biblioteker og bruke det på en god måte
 * God bruk av JavaDoc har vært veldig viktig
-* 
+* Møter funker best når vi har en agenda for hva vi skal gjøre på møtet
 
 ## Nedstengning
 * Har like mange møter, men måten de utføres på er annerledes. Før kodet vi gjerne sammen, så over hva vi hadde gjort og gav kommentarer men nå er møtene mer standsups og fordeling av oppgaver. GitHub har blitt platformen for å se over kode og møtene er mest for statussjekk etc.
